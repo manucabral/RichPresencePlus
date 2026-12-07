@@ -31,7 +31,7 @@ windows = { version = "0.62", features = [
 ] }
 webview2-com = "0.39"
 windows-future = "0.3"
-windows-registry = "0.6"
+windows-registry = "0.101"
 
 [dev-dependencies]
 proptest.workspace = true
