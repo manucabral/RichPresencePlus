@@ -30,7 +30,7 @@ windows = { version = "0.62", features = [
     "Win32_UI_WindowsAndMessaging",
 ] }
 webview2-com = "0.39"
-windows-future = "0.3"
+windows-future = "0.101"
 windows-registry = "0.6"
 
 [dev-dependencies]
