@@ -10,6 +10,18 @@ updates:
     groups:
       rust:
         update-types: [minor, patch]
+    ignore:
+      # These follow the version Tauri and webview2-com use: two versions of
+      # windows-core do not share their types.
+      - dependency-name: "windows"
+        versions: [">= 0.63"]
+      - dependency-name: "windows-future"
+        versions: [">= 0.4"]
+      - dependency-name: "windows-registry"
+        versions: [">= 0.7"]
+      # From 3.6 on it brings aws-lc-rs, and the updater already brings ring.
+      - dependency-name: "ureq"
+        update-types: [version-update:semver-minor]
   - package-ecosystem: npm
     directory: /
     schedule:
