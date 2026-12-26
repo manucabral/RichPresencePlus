@@ -3,3 +3,6 @@
 overrides:
   "@emnapi/core": ^1.11.3
   "@emnapi/runtime": ^1.11.3
+  # svgo still asks for versions of these with known vulnerabilities.
+  css-select: ^7.0.0
+  css-what: ^8.1.0
