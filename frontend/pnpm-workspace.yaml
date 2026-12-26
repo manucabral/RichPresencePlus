@@ -1,4 +1,7 @@
 ignoredBuiltDependencies:
   - esbuild
 overrides:
+  # The build tools still ask for versions of these with known vulnerabilities.
+  css-select: ^7.0.0
+  semver@6: ^6.3.2
   rollup: ^4.67.4
